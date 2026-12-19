@@ -4,6 +4,8 @@
 
 When code becomes cheap to print, engineering value shifts from typing the code to knowing what should exist, how it fits together, and whether the printer has quietly made a mess.
 
+![The Boundaries](diagrams/the-boundaries.png)
+
 ## Part I — The Economics of the Code Printer
 
 *When code becomes cheap, what becomes expensive?*

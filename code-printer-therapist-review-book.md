@@ -2,6 +2,8 @@
 
 *Software Engineering in the AI Era. [Nanw1103](https://github.com/nanw1103/software-printer-therapist-notebook), with thanks to [Keithballinger](https://github.com/keithballinger) for the core ideas. Dec. 18, 2026*
 
+![The Core Three](diagrams/the-core-three.png)
+
 ## The Problem
 
 - The printer prints a huge stack. That is not what people need to review. What should an effective review include?

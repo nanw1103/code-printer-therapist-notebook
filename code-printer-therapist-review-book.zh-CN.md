@@ -2,6 +2,8 @@
 
 *AI 时代的软件工程。[Nanw1103](https://github.com/nanw1103/software-printer-therapist-notebook)，核心想法感谢 [Keithballinger](https://github.com/keithballinger)。Dec. 18, 2026*
 
+![The Core Three](diagrams/the-core-three.png)
+
 ## 问题
 
 - 打印机打印一大摞，这不是人需要评审的。有效评审应该包括什么？
