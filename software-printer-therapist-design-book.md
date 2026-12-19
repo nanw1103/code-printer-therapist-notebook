@@ -1,7 +1,6 @@
 # The Software Printer Therapist's Notebook: Why Architecture Matters More When Code Is Cheap
 
-*Software Engineering in the AI Era*
-*[Nanw1103](https://github.com/nanw1103/software-printer-therapist-notebook), Nov. 11, 2026*
+*Software Engineering in the AI Era. [Nanw1103](https://github.com/nanw1103/software-printer-therapist-notebook), Nov. 11, 2026*
 
 When code becomes cheap to print, engineering value shifts from typing the code to knowing what should exist, how it fits together, and whether the printer has quietly made a mess.
 

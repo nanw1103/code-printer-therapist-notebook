@@ -1,14 +1,16 @@
 # Software Printer Therapist: Review Book
 
+*Software Engineering in the AI Era. [Nanw1103](https://github.com/nanw1103/software-printer-therapist-notebook), Dec. 18, 2026*
+
 ## The Problem
 
 - The printer prints a huge stack. That is not what people need to review. What should an effective review include?
 
 ## What To Do - Author Submits the "Core Three"
 
-- Present the boundary: what the component is responsible for, where its boundary is, what it depends on, and what depends on it.
-- Present the decision: what was chosen and why. Present at least one alternative and why it was not selected.
-- Present the verification: what ran, what passed, what was not covered.
+- Boundary: what the component is responsible for, where its boundary is, what layer it sits in, what it depends on, and what depends on it.
+- Decision: what was chosen and why. Present at least one alternative and why it was not selected.
+- Verification: what was tested.
 
 ## What Not To Do
 

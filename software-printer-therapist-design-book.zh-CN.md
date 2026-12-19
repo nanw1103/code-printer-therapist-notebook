@@ -1,7 +1,6 @@
 # 软件打印机治疗师笔记：代码变廉价之后，架构为何更重要
 
-*AI 时代的软件工程*
-*[Nanw1103](https://github.com/nanw1103/software-printer-therapist-notebook), Nov. 11, 2026*
+*AI 时代的软件工程。[Nanw1103](https://github.com/nanw1103/software-printer-therapist-notebook), Nov. 11, 2026*
 
 当代码变得像打印一样廉价，工程的价值就从“敲代码”转向了解“应该存在什么、各部分如何组合，以及打印机是否悄悄把事情搞砸了”。
 
