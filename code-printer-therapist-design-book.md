@@ -1,10 +1,10 @@
-# The Software Printer Therapist's Notebook: Why Architecture Matters More When Code Is Cheap
+# The Code Printer Therapist's Notebook: Why Architecture Matters More When Code Is Cheap
 
 *Software Engineering in the AI Era. [Nanw1103](https://github.com/nanw1103/software-printer-therapist-notebook), Nov. 11, 2026*
 
 When code becomes cheap to print, engineering value shifts from typing the code to knowing what should exist, how it fits together, and whether the printer has quietly made a mess.
 
-## Part I — The Economics of the Software Printer
+## Part I — The Economics of the Code Printer
 
 *When code becomes cheap, what becomes expensive?*
 
@@ -36,7 +36,7 @@ When code becomes cheap to print, engineering value shifts from typing the code 
 > **A component should be small enough to regenerate, clear enough to review, and independent enough to replace.**
 
 
-## Part III — Confessions of a Software Printer Therapist
+## Part III — Confessions of a Code Printer Therapist
 
 *The printer is confident. Someone still needs to understand the software.*
 
