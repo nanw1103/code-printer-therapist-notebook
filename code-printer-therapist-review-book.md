@@ -1,6 +1,6 @@
 # Code Printer Therapist: Review Book
 
-*Software Engineering in the AI Era. [Nanw1103](https://github.com/nanw1103/software-printer-therapist-notebook), Dec. 18, 2026*
+*Software Engineering in the AI Era. [Nanw1103](https://github.com/nanw1103/software-printer-therapist-notebook), with thanks to [Keithballinger](https://github.com/keithballinger) for the core ideas. Dec. 18, 2026*
 
 ## The Problem
 

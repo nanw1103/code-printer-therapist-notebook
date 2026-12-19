@@ -1,6 +1,6 @@
 # 软件打印机治疗师：评审之书
 
-*AI 时代的软件工程。[Nanw1103](https://github.com/nanw1103/software-printer-therapist-notebook), Dec. 18, 2026*
+*AI 时代的软件工程。[Nanw1103](https://github.com/nanw1103/software-printer-therapist-notebook)，核心想法感谢 [Keithballinger](https://github.com/keithballinger)。Dec. 18, 2026*
 
 ## 问题
 
