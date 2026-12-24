@@ -6,9 +6,10 @@
 
 ![Printer Therapist](diagrams/code-printer-therapist.png)
 
-## 两本书
+## 三本书
 
 - **[设计之书](code-printer-therapist-design-book.zh-CN.md)**：治疗师怎么做设计。代码照打，边界照守，别让打印机告诉你地基没问题。
 - **[评审之书](code-printer-therapist-review-book.zh-CN.md)**：治疗师怎么做评审。作者带思路，评审者做判断，不说“在我的打印机上是好的”。
+- **[治理之书](code-printer-therapist-governance-book.zh-CN.md)**：治疗师怎么做治理。Agent 干活，人定规矩，打印机不能给自己打分。
 
 [English](README.md)
